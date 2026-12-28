@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
@@ -370,15 +370,15 @@ const DEFAULT_SETTINGS = {
 };
 
 const DEFAULT_PRODUCTS = [
-  { id: 1, brand: "Apple", name: "iPhone 15 Pro Max", specs: "8GB/256GB • 6.7\" OLED • 48MP", price: 39900, mrp: 159900, stock: true },
-  { id: 2, brand: "Apple", name: "iPhone 15 Pro", specs: "8GB/128GB • 6.1\" OLED • Titanium", price: 35990, mrp: 134900, stock: true },
-  { id: 3, brand: "Apple", name: "iPhone 15", specs: "6GB/128GB • 6.1\" • 48MP Camera", price: 29999, mrp: 79900, stock: true },
-  { id: 4, brand: "Apple", name: "iPhone 14", specs: "6GB/128GB • 6.1\" Super Retina", price: 27999, mrp: 69900, stock: true },
-  { id: 5, brand: "Apple", name: "iPhone 13", specs: "4GB/128GB • A15 Bionic", price: 48999, mrp: 25900, stock: true },
-  { id: 6, brand: "Samsung", name: "Galaxy S24 Ultra 5G", specs: "12GB/256GB • 200MP • S-Pen", price: 32999, mrp: 134999, stock: true },
-  { id: 7, brand: "Samsung", name: "Galaxy S24+ 5G", specs: "12GB/256GB • 6.7\" AMOLED", price: 29999, mrp: 109999, stock: true },
-  { id: 8, brand: "Samsung", name: "Galaxy S24 5G", specs: "8GB/128GB • 6.2\" 120Hz", price: 27999, mrp: 99999, stock: true },
-  { id: 9, brand: "Samsung", name: "Galaxy S23 FE 5G", specs: "8GB/128GB • 50MP OIS", price: 35999, mrp: 79999, stock: true },
+  { id: 1, brand: "Apple", name: "iPhone 15 Pro Max", specs: "8GB/256GB • 6.7\" OLED • 48MP", price: 35900, mrp: 159900, stock: true },
+  { id: 2, brand: "Apple", name: "iPhone 15 Pro", specs: "8GB/128GB • 6.1\" OLED • Titanium", price: 32990, mrp: 134900, stock: true },
+  { id: 3, brand: "Apple", name: "iPhone 15", specs: "6GB/128GB • 6.1\" • 48MP Camera", price: 21999, mrp: 79900, stock: true },
+  { id: 4, brand: "Apple", name: "iPhone 14", specs: "6GB/128GB • 6.1\" Super Retina", price: 23999, mrp: 69900, stock: true },
+  { id: 5, brand: "Apple", name: "iPhone 13", specs: "4GB/128GB • A15 Bionic", price: 19999, mrp: 5900, stock: true },
+  { id: 6, brand: "Samsung", name: "Galaxy S24 Ultra 5G", specs: "12GB/256GB • 200MP • S-Pen", price: 22999, mrp: 134999, stock: true },
+  { id: 7, brand: "Samsung", name: "Galaxy S24+ 5G", specs: "12GB/256GB • 6.7\" AMOLED", price: 19999, mrp: 109999, stock: true },
+  { id: 8, brand: "Samsung", name: "Galaxy S24 5G", specs: "8GB/128GB • 6.2\" 120Hz", price: 17999, mrp: 99999, stock: true },
+  { id: 9, brand: "Samsung", name: "Galaxy S23 FE 5G", specs: "8GB/128GB • 50MP OIS", price: 31999, mrp: 79999, stock: true },
   { id: 10, brand: "Samsung", name: "Galaxy A55 5G", specs: "8GB/128GB • Metal Frame", price: 12999, mrp: 42999, stock: true },
   { id: 11, brand: "Samsung", name: "Galaxy A35 5G", specs: "8GB/128GB • 5000mAh", price: 11999, mrp: 33999, stock: true },
   { id: 12, brand: "Samsung", name: "Galaxy M34 5G", specs: "6GB/128GB • 6000mAh", price: 8999, mrp: 24499, stock: true },
